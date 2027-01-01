@@ -8,7 +8,7 @@ readings to a web dashboard.
 - Water level distance using an ultrasonic sensor
 - Data sent over Wi-Fi every 10 seconds
 
-## Planned / in progress
+## Planned 
 - pH monitoring
 - Automatic solenoid valve control through a relay
 
